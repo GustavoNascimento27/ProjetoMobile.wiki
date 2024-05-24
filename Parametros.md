@@ -1,4 +1,6 @@
 TextButton
+<br>
+![text button ](https://github.com/GustavoNascimento27/ProjetoMobile/assets/150342155/8568eaf8-ca5c-434b-84fc-d5ee9adef7f6)
 Será usado para exibir o texto na interface, porém ao clicar no widget, redireciona para outro lugar.
 
 Parâmetros:
@@ -7,12 +9,16 @@ Parâmetros:
 - Data: texto exibido
 
 Icon
+<br>
+![icon](https://github.com/GustavoNascimento27/ProjetoMobile/assets/150342155/0ea15a41-f42b-48f6-975a-9c2cd93305ea)
 Serve para exibir ícones gráficos na inteface do usuário
 
 Parâmetros:
 - Side: tamanho do ícone
 
 AppBar
+<br>
+![app bar](https://github.com/GustavoNascimento27/ProjetoMobile/assets/150342155/712e91a5-3dc4-4b8e-9890-3d218edd6ca0)
 Serve para exibir uma barra de aplicativo, onde mais widgets estão armazenados dentro
 
 Parâmetros:
