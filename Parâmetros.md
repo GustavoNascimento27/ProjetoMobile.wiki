@@ -36,6 +36,7 @@ color: Colors.green,
 alignment: Alignment.center,
 
 ![image](https://github.com/GustavoNascimento27/ProjetoMobile/assets/126821696/cef4f094-535d-4097-b026-90b777818bca)
+<br>
 Os 8 botoes (elevatedbutton) serao organizados usando flex layout do flutter, com collumns e rows
 
 
