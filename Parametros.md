@@ -1,6 +1,7 @@
 TextButton
 <br>
 ![text button ](https://github.com/GustavoNascimento27/ProjetoMobile/assets/150342155/8568eaf8-ca5c-434b-84fc-d5ee9adef7f6)
+<br>
 Será usado para exibir o texto na interface, porém ao clicar no widget, redireciona para outro lugar.
 
 Parâmetros:
@@ -11,6 +12,7 @@ Parâmetros:
 Icon
 <br>
 ![icon](https://github.com/GustavoNascimento27/ProjetoMobile/assets/150342155/0ea15a41-f42b-48f6-975a-9c2cd93305ea)
+<br>
 Serve para exibir ícones gráficos na inteface do usuário
 
 Parâmetros:
@@ -19,6 +21,7 @@ Parâmetros:
 AppBar
 <br>
 ![app bar](https://github.com/GustavoNascimento27/ProjetoMobile/assets/150342155/712e91a5-3dc4-4b8e-9890-3d218edd6ca0)
+<br>
 Serve para exibir uma barra de aplicativo, onde mais widgets estão armazenados dentro
 
 Parâmetros:
@@ -46,6 +49,9 @@ Parâmetros:
 - onPressed: Função chamada quando o botão é pressionado
 
 Image
+<br>
+![image](https://github.com/GustavoNascimento27/ProjetoMobile/assets/150342155/9b32bd24-419b-4177-8769-0ded83885469)
+<br>
 Define a imagem a ser exibida na interface, sendo muito importante nos elementos visuais do app
 
 Parâmetros:
@@ -53,6 +59,9 @@ Parâmetros:
 - fit: Define a adaptação da imagem dentro da aplicação
 
 Text
+<br>
+![text button](https://github.com/GustavoNascimento27/ProjetoMobile/assets/150342155/4f49f815-767e-4e89-9842-33e3eef80e03)
+<br>
 Serve para exibir texto na interface do app, geralmente estáticos
 
 Parâmetros:
