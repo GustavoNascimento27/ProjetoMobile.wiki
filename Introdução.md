@@ -1,0 +1,2 @@
+Essa é a wiki do aplicativo Pescafish, criado para informar aqueles que são iniciantes no ramo da pescaria e são residentes das cidade de Santos e Guarujá. O aplicativo fornece informações sobre tipos de iscas e varas apropriadas para determinados tipos de pesca, peixes encontrados nas regiões, locais de pesca, dicas entre outros materiais úteis.
+![image](https://github.com/GustavoNascimento27/ProjetoMobile/assets/126821696/1e039286-67fe-4da0-b6bf-b29b9f759501)
