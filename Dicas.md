@@ -1,7 +1,7 @@
 Apertando no botão "Dicas" da pagina inicial o usuário será direcionado para essa pagina.
 
 ![tela dicas j](https://github.com/GustavoNascimento27/ProjetoMobile/assets/150342155/ec30e510-daf4-4502-a360-9aac77b9a759)
-![tela dicas cima](https://github.com/GustavoNascimento27/ProjetoMobile/assets/150342155/c45d6af0-2618-4532-9fc7-d04505df0fca)
+
 
 
 ![image](https://github.com/GustavoNascimento27/ProjetoMobile/assets/126821696/d790efcd-4d40-4252-90e6-2024b343053e)
