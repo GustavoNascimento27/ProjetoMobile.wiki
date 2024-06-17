@@ -26,8 +26,11 @@ a classe peixecard é declarada no fim do código possuindo as descrições dos 
 ![image](https://github.com/GustavoNascimento27/ProjetoMobile/assets/126821696/6ac18945-6450-473a-be58-3fd0bec16180)
 Há de se notar tambem a presença das const dividers: estas servem como as barras que dividem os peixes
 
-https://github.com/GustavoNascimento27/ProjetoMobile/assets/126821696/1a7e76f3-8d8b-4fe8-b63f-a7cd77c2edde
 
 
+
+
+
+https://github.com/GustavoNascimento27/ProjetoMobile/assets/126821696/1b8645f5-6afe-45e0-9def-ee774b158cab
 
 
